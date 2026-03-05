@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Flow - Carbon Credit P2P DEX</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1><a href="index.html">Carbon Credit P2P DEX</a></h1>
+      <p>UX/UI Design Documentation</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="project.html">Project</a>
+        <a href="flow.html">User Flow</a>
+        <a href="goals.html">Goals</a>
+      </nav>
+    </header>
+    <section>
+      <h1>User Flow - Binance P2P Reference</h1>
+      <p>This document breaks down the Binance P2P flow as a reference for our CO2E DEX design.</p>
+      <hr>
+      <h2>Core Screens</h2>
+      <h3>1. Home / Browse Ads</h3>
+      <pre>
+┌─────────────────────────────────────┐
+│  [Buy] [Sell]  |  Filter ▼         │
+├─────────────────────────────────────┤
+│  Price   Amount   Available  Trader │
+│  $X.XX   $50-500  10,000 USDT  ⭐4.9│
+│  $X.XX   $100-1k  50,000 USDT  ⭐4.8│
+│  ...                                │
+└─────────────────────────────────────┘
+      </pre>
+      <p><strong>Key elements:</strong></p>
+      <ul>
+        <li>Buy/Sell toggle</li>
+        <li>Filter by price, payment method, amount</li>
+        <li>Each row = one ad with trader reputation</li>
+      </ul>
+      <hr>
+      <h3>2. Ad Detail</h3>
+      <pre>
+┌─────────────────────────────────────┐
+│  Price: $X.XX per USDT              │
+│  Limits: $100 - $1,000              │
+│  Available: 10,000 USDT             │
+├─────────────────────────────────────┤
+│  Trader: MerchantName ⭐⭐⭐⭐⭐ (4.9) │
+│  Trades: 1,234 | Completion: 98%    │
+│  Response time: 5 min               │
+├─────────────────────────────────────┤
+│  Terms:                             │
+│  - Pay within 15 minutes            │
+│  - No third-party payments          │
+├─────────────────────────────────────┤
+│  [Buy USDT]  [Sell USDT]            │
+└─────────────────────────────────────┘
+      </pre>
+      <hr>
+      <h3>3. Create Ad (Seller)</h3>
+      <pre>
+┌─────────────────────────────────────┐
+│  I want to: [Buy] [Sell]            │
+│  Token: USDT ▼                      │
+│  Price: $____ (or market rate)      │
+│  Limits: $____ to $____             │
+│  Available amount: ______           │
+│  Payment methods: [Bank] [PromptPay]│
+│  Terms: ___________________________ │
+├─────────────────────────────────────┤
+│  [Create Ad]                        │
+└─────────────────────────────────────┘
+      </pre>
+      <hr>
+      <h3>4. Trade Chat / Escrow</h3>
+      <pre>
+┌─────────────────────────────────────┐
+│  Trade #12345 | Escrow Active       │
+│  Buyer pays, Seller releases        │
+├─────────────────────────────────────┤
+│  Chat:                              │
+│  Buyer: I've sent payment           │
+│  Seller: Confirming...              │
+├─────────────────────────────────────┤
+│  [Payment Sent]  [Release Crypto]   │
+│  [Appeal]                           │
+└─────────────────────────────────────┘
+      </pre>
+      <hr>
+      <h3>5. Portfolio / Orders</h3>
+      <pre>
+┌─────────────────────────────────────┐
+│  [Active] [Completed] [Cancelled]   │
+├─────────────────────────────────────┤
+│  #12345 | Buy 100 USDT | Pending    │
+│  #12344 | Sell 500 USDT | Completed │
+│  ...                                │
+└─────────────────────────────────────┘
+      </pre>
+      <hr>
+      <h2>User Flows</h2>
+      <h3>Buyer Flow</h3>
+      <ol>
+        <li>Browse ads (filter by price, amount)</li>
+        <li>Click ad → see details + trader reputation</li>
+        <li>Click "Buy" → enter amount → confirm</li>
+        <li><strong>Escrow locks seller's crypto</strong></li>
+        <li>Buyer sends payment (off-chain: bank transfer)</li>
+        <li>Buyer clicks "Payment Sent"</li>
+        <li>Seller confirms → escrow releases crypto</li>
+        <li>Trade complete, rate seller</li>
+      </ol>
+      <h3>Seller Flow</h3>
+      <ol>
+        <li>Create ad (set price, limits, terms)</li>
+        <li>Wait for buyer to initiate</li>
+        <li><strong>Escrow locks your crypto automatically</strong></li>
+        <li>Buyer sends payment (off-chain)</li>
+        <li>Confirm receipt → release crypto</li>
+        <li>Trade complete, rate buyer</li>
+      </ol>
+      <hr>
+      <h2>Key UX Patterns to Copy</h2>
+      <table>
+        <tr><th>Pattern</th><th>Why It Works</th></tr>
+        <tr><td><strong>Reputation system</strong></td><td>Stars, trade count, completion rate builds trust</td></tr>
+        <tr><td><strong>Escrow protection</strong></td><td>Crypto locked until both sides confirm</td></tr>
+        <tr><td><strong>Trade chat</strong></td><td>Built-in communication for disputes</td></tr>
+        <tr><td><strong>Clear status</strong></td><td>Pending, paid, completed, appealed</td></tr>
+        <tr><td><strong>Time limits</strong></td><td>Auto-cancel if payment not sent in X minutes</td></tr>
+        <tr><td><strong>Appeal process</strong></td><td>Support介入 when dispute happens</td></tr>
+      </table>
+      <hr>
+      <h2>Adaptation for CO2E DEX</h2>
+      <h3>What's Different:</h3>
+      <ul>
+        <li>✅ No off-chain bank transfers</li>
+        <li>✅ Everything is on-chain (token ↔ token)</li>
+        <li>✅ Simpler confirmation flow</li>
+      </ul>
+      <h3>What Stays:</h3>
+      <ul>
+        <li>✅ Browse + filter ads</li>
+        <li>✅ Trader reputation</li>
+        <li>✅ Trade chat (optional but recommended)</li>
+        <li>✅ Clear status indicators</li>
+        <li>✅ Escrow mechanism</li>
+      </ul>
+      <hr>
+      <p><em>Next: Wireframe screens based on this flow</em></p>
+    </section>
+    <footer>
+      <p>Generated by Yodchai for Poom</p>
+    </footer>
+  </div>
+</body>
+</html>

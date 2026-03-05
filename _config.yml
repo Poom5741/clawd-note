@@ -1,0 +1,12 @@
+title: Carbon Credit P2P DEX
+description: UX/UI Design Documentation
+theme: jekyll-theme-minimal
+show_downloads: false
+google_analytics:
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default

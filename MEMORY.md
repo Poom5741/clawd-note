@@ -129,6 +129,31 @@ loop until **the draft meets publication standards** (max: 3):
 **Install:** `npx skills add openprose/prose`
 **Docs:** https://prose.md
 
+### Multi-Agent Hybrid Routing System
+**Designed:** 2026-03-08
+**Status:** 📋 Proposed (ready for implementation)
+
+**Concept:** Hybrid routing for multi-agent conversations:
+- **Explicit:** `/<agent> <message>` when you know the category
+- **Auto:** Natural language → AI detects and routes automatically
+
+**Agent Personas:**
+| Agent | Command | Expertise |
+|-------|---------|-----------|
+| Project Manager | `/pm` | GitHub, Kanban, sprints, tasks |
+| Secretary | `/sec` | Calendar, reminders, habits, personal |
+| Trading Analyst | `/trade` | EURUSD, crypto, wallets, markets |
+| DevOps Engineer | `/dev` | VPS, Docker, deployments, monitoring |
+| Research Assistant | `/research` | Web search, analysis, docs |
+
+**Mixed Intent Support:**
+- Message: "Update board and remind me to pay bills"
+- Routes to: Project Manager + Secretary (parallel)
+- Aggregates responses into one reply
+
+**Spec:** `/research/multi-agent-hybrid-routing.md`
+**Implementation:** Phase-based (Foundation → Auto-Routing → Mixed Intents → Polish)
+
 ## Pending Tasks
 - [ ] Investigate faucet timeout errors
 - [ ] Fix wallet monitoring announcement delivery

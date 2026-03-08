@@ -9,7 +9,7 @@
 
 | 📦 Backlog | 📋 To Do | 🔄 In Progress | 👀 Review | ✅ Done |
 |------------|----------|----------------|-----------|---------|
-| See [Backlog](../backlog/) | - S1-07: User persona<br>- S1-08: Contract specs | — | - S1-09: v0 frontend mock | - Project setup<br>- Knowledge graph<br>- Goals & milestones<br>- Binance P2P flow doc<br>- GitHub Pages docs |
+| See [Backlog](../backlog/) | - S1-08: Design assumptions | — | - S1-09: v0 frontend mock | - Project setup<br>- Knowledge graph<br>- Goals & milestones<br>- Binance P2P flow doc<br>- GitHub Pages docs<br>- User personas |
 | | | | | |
 
 ---
@@ -26,11 +26,11 @@
 | S1-04 | Document Binance P2P reference flow | ✅ Done | 5 |
 | S1-05 | Create GitHub Pages site | ✅ Done | 3 |
 | ~~S1-06~~ | ~~Screenshot Binance P2P screens~~ | ❌ Removed | — |
-| S1-07 | Define user persona | 📋 To Do | 3 |
+| S1-07 | Define user persona | ✅ Done | 3 |
 | S1-08 | Design based on current knowledge | 📋 To Do | 2 |
 | S1-09 | Generate frontend mock with v0 | ✅ Done | 8 |
 
-**Total Points:** 29 | **Completed:** 24/29 (83%)
+**Total Points:** 29 | **Completed:** 27/29 (93%)
 
 ---
 
@@ -61,4 +61,4 @@ Day 3 (Mar 7): ████████████████████
 
 ---
 
-*Last updated: 2026-03-08*
+*Last updated: 2026-03-08 (S1-07 complete)*

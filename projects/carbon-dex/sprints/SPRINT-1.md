@@ -16,11 +16,11 @@
 | S1-04: Binance P2P flow doc | ✅ Done | 5 | Yodchai |
 | S1-05: GitHub Pages docs | ✅ Done | 3 | Yodchai |
 | ~~S1-06: Screenshot Binance P2P~~ | ❌ Removed | — | — |
-| S1-07: User persona | 📋 To Do | 3 | Poom |
+| S1-07: User persona | ✅ Done | 3 | Poom |
 | S1-08: Design based on current knowledge | 📋 To Do | 2 | Poom |
 | S1-09: v0 frontend mock | ✅ Done | 8 | Poom |
 
-**Total:** 29 points | **Done:** 24 pts (83%)
+**Total:** 29 points | **Done:** 27 pts (93%)
 
 ---
 

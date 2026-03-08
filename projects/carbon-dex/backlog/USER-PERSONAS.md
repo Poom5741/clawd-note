@@ -17,6 +17,22 @@ We're designing a **Binance P2P-style marketplace** for carbon credits on CO2E C
 
 ---
 
+## 💳 Payment Method Decision
+
+**Stablecoin ONLY on blockchain** (no bank transfers, no fiat)
+
+| Implication | Design Impact |
+|-------------|---------------|
+| **Buyers need crypto onboarding** | Must abstract wallet complexity for non-crypto users |
+| **Single payment method** | Simpler UX — no payment method selection |
+| **Instant settlement** | No 30-90 day delays like traditional brokers |
+| **Global by default** | No cross-border payment friction |
+| **Escrow in stablecoin** | Smart contract holds funds until release |
+
+**Key Design Challenge:** Make stablecoin payments feel as simple as credit card checkout for users like Sarah (non-crypto-native).
+
+---
+
 ## 👤 Persona 1: The Buyer
 
 ### Profile: "Corporate Sustainability Officer"
@@ -51,7 +67,7 @@ We're designing a **Binance P2P-style marketplace** for carbon credits on CO2E C
 - Researches extensively before buying
 - Needs to show proof to management/board
 - Willing to pay slight premium for trust/verification
-- Prefers bank transfer over crypto if possible
+- **Payment:** Stablecoin only (needs onboarding support)
 - Values clear documentation and receipts
 
 ### Quote
@@ -96,6 +112,7 @@ We're designing a **Binance P2P-style marketplace** for carbon credits on CO2E C
 - May offer volume discounts
 - Needs escrow protection (doesn't trust unknown buyers)
 - Values platform that brings serious buyers
+- **Payment:** Stablecoin only (comfortable with crypto)
 
 ### Quote
 
@@ -147,12 +164,12 @@ We're designing a **Binance P2P-style marketplace** for carbon credits on CO2E C
 
 ## 🔍 Tech Level Considerations
 
-| User Type | Crypto Comfort | Wallet Experience | Payment Preference |
-|-----------|----------------|-------------------|---------------------|
-| **Buyer (Sarah)** | Low-Medium | Needs abstraction | Bank transfer > Stablecoin |
-| **Seller (Marcus)** | Medium | Can manage wallet | Stablecoin > Bank transfer |
+| User Type | Crypto Comfort | Wallet Experience | Payment Method |
+|-----------|----------------|-------------------|----------------|
+| **Buyer (Sarah)** | Low-Medium | Needs abstraction | Stablecoin (onboarding required) |
+| **Seller (Marcus)** | Medium | Can manage wallet | Stablecoin |
 
-**Design Decision:** Support BOTH crypto-native and crypto-curious users. Abstract complexity for beginners, expose advanced features for power users.
+**Design Decision:** Stablecoin ONLY. Abstract wallet complexity for buyers like Sarah — make it feel as simple as credit card checkout.
 
 ---
 
@@ -179,6 +196,8 @@ We're designing a **Binance P2P-style marketplace** for carbon credits on CO2E C
 - Default to simple mode, offer "advanced" toggle
 - Mobile-first (sellers in emerging markets use phones)
 - Multi-language from day 1 (EN + TH + local languages)
+- **Stablecoin onboarding flow** for non-crypto buyers (Sarah)
+- **Wallet abstraction** — hide complexity, show simple "Pay USDT" button
 
 ---
 

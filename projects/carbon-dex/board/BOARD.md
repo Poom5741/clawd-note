@@ -9,7 +9,7 @@
 
 | 📦 Backlog | 📋 To Do | 🔄 In Progress | 👀 Review | ✅ Done |
 |------------|----------|----------------|-----------|---------|
-| See [Backlog](../backlog/) | - S1-07: User persona<br>- S1-08: Contract specs | - S1-06: Binance P2P screenshots | - S1-09: v0 frontend mock | - Project setup<br>- Knowledge graph<br>- Goals & milestones<br>- Binance P2P flow doc<br>- GitHub Pages docs |
+| See [Backlog](../backlog/) | - S1-07: User persona<br>- S1-08: Contract specs | — | - S1-09: v0 frontend mock | - Project setup<br>- Knowledge graph<br>- Goals & milestones<br>- Binance P2P flow doc<br>- GitHub Pages docs |
 | | | | | |
 
 ---
@@ -25,12 +25,12 @@
 | S1-03 | Define goals and milestones | ✅ Done | 3 |
 | S1-04 | Document Binance P2P reference flow | ✅ Done | 5 |
 | S1-05 | Create GitHub Pages site | ✅ Done | 3 |
-| S1-06 | Screenshot Binance P2P screens | 🔄 In Progress | 5 |
+| ~~S1-06~~ | ~~Screenshot Binance P2P screens~~ | ❌ Removed | — |
 | S1-07 | Define user persona | 📋 To Do | 3 |
-| S1-08 | Get smart contract specs from co-worker | 📋 To Do | 2 |
-| S1-09 | Generate frontend mock with v0 | 👀 Review | 8 |
+| S1-08 | Design based on current knowledge | 📋 To Do | 2 |
+| S1-09 | Generate frontend mock with v0 | ✅ Done | 8 |
 
-**Total Points:** 34 | **Completed:** 16/34 (47%) | **In Review:** 8 pts
+**Total Points:** 29 | **Completed:** 24/29 (83%)
 
 ---
 
@@ -48,7 +48,6 @@ Day 3 (Mar 7): ████████████████████
 
 | Blocker | Impact | Owner | Status |
 |---------|--------|-------|--------|
-| Waiting on smart contract timeline | Can't finalize flow design | Co-worker | ⏳ Pending |
 | GitHub Pages not enabled | Can't share docs publicly | Poom | ⏳ Pending |
 
 ---

@@ -41,19 +41,9 @@ All user stories for Carbon Credit P2P DEX project.
 - **Status:** ✅ Done
 - **Points:** 3
 
-### S1-06: Screenshot Binance P2P screens
-- **As a** designer
-- **I want** visual references of Binance P2P
-- **So that** I can analyze the UX patterns
-- **Status:** 🔄 In Progress
-- **Points:** 5
-- **Acceptance Criteria:**
-  - [ ] Home/browse screen
-  - [ ] Ad detail screen
-  - [ ] Create ad screen
-  - [ ] Trade/escrow screen
-  - [ ] Portfolio screen
-  - [ ] Notes on what works well
+### ~~S1-06: Screenshot Binance P2P screens~~
+- **Status:** ❌ Removed (no longer needed)
+- **Reason:** v0 frontend mock (S1-09) generated instead. Direct mock is more valuable than screenshots.
 
 ### S1-07: Define user persona
 - **As a** designer
@@ -66,17 +56,16 @@ All user stories for Carbon Credit P2P DEX project.
   - [ ] Seller persona (who sells carbon credits?)
   - [ ] Their goals, pain points, tech level
 
-### S1-08: Get smart contract specs
+### S1-08: Design based on current knowledge
 - **As a** developer
-- **I want** to understand contract capabilities
-- **So that** I design feasible UX
+- **I want** to design the UX based on what we know now
+- **So that** we can move forward without waiting on contract specs
 - **Status:** 📋 To Do
 - **Points:** 2
-- **Acceptance Criteria:**
-  - [ ] Escrow mechanism details
-  - [ ] What data is on-chain
-  - [ ] Trade flow (atomic vs multi-step)
-  - [ ] Timeline for contract readiness
+- **Approach:**
+  - [ ] Document assumptions about contract capabilities
+  - [ ] Design flexible UX that can adapt to contract changes
+  - [ ] Note areas that may need iteration once contracts are ready
 
 ### S1-09: Generate frontend mock with v0
 - **As a** developer

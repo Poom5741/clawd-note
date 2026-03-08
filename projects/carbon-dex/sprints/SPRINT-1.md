@@ -18,9 +18,9 @@
 | S1-06: Screenshot Binance P2P | 🔄 In Progress | 5 | Poom |
 | S1-07: User persona | 📋 To Do | 3 | Poom |
 | S1-08: Smart contract specs | 📋 To Do | 2 | Poom |
-| S1-09: v0 frontend mock | 🔄 In Progress | 8 | Poom |
+| S1-09: v0 frontend mock | 👀 Review | 8 | Poom |
 
-**Total:** 34 points | **Done:** 16 pts (47%)
+**Total:** 34 points | **Done:** 16 pts (47%) | **Review:** 8 pts
 
 ---
 
